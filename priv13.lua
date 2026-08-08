@@ -106,11 +106,13 @@ local function statusCheckLoop()
 	until not checkStatus(statusUrl)
 end
 
+--[[
 if checkStatus(statusUrl) then
 	task.spawn(statusCheckLoop)
 	print("yes nigga")
 	print("loaded")
-end
+end 
+]]
 
 print("remove ur parents")
 if not game:IsLoaded() then
@@ -156,6 +158,12 @@ local libraryUrl = "https://raw.githubusercontent.com/veracrypter/storage/refs/h
 local libraryLoaded, librarySource = pcall(function()
 	return game:HttpGet(libraryUrl)
 end)
+
+if not (libraryLoaded and type(librarySource) == "string" and librarySource ~= "") then
+	libraryLoaded, librarySource = pcall(function()
+		return game:HttpGet("https://raw.githubusercontent.com/eradicator2/priv13-criminality/refs/heads/main/library.txt")
+	end)
+end
 
 if not (libraryLoaded and type(librarySource) == "string" and librarySource ~= "") then
 	warn("ui library wont load idk why")

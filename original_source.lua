@@ -2288,7 +2288,6 @@ local esp = { players = {}, screengui = Instance.new("ScreenGui", esp_gui_parent
 
                 -- нейм
                 objects["name"].TextColor3 = status_color or flags["Name_Color"].Color
-)
                 objects["box_color"].Color      = flags["Box_Color"].Color
                 objects["distance"].TextColor3  = flags["Distance_Color"].Color
 

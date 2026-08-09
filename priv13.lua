@@ -1,5 +1,4 @@
 --[[
-Reconstructed by https://discord.gg/PGaRTA9GcW. 
 Some parts are still partially reconstructed or remain as pseudocode: partTracer, parts of NoScope and HideBody, some Melee Aura and Lighting / Visual FX logic, and a few parts of Silent Aim / ESP.
 ]]
 
